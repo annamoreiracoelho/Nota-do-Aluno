@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Nota do Aluno</title>
+</head>
+
+<body>
+
+<h1>Resultado do Aluno</h1>
+
+<input type="number" id="nota" placeholder="Digite a nota">
+<br><br>
+
+<button onclick="enter()">
+    Enter
+</button>
+
+<p id="resultado"></p>
+
+<script>
+
+function enter(){
+
+    let nota = Number(document.getElementById("nota").value);
+
+    if(nota >= 6){
+
+        document.getElementById("resultado").innerHTML =
+        "Aprovado";
+
+    }else if(nota >= 4){
+
+        document.getElementById("resultado").innerHTML =
+        "Recuperação";
+
+    }else{
+
+        document.getElementById("resultado").innerHTML =
+        "Reprovado";
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
